@@ -55,6 +55,8 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
+        val repository = (application as RateioContaApplication).repository
+
         setContent {
             RateioContaTheme {
 
